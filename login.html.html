@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج تسجيل الدخول</title>
+    <style>
+        body {
+            background-color: #a6e3e9;
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: right;
+            padding: 20px;
+        }
+
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        input, select {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <h3>تسجيل الدخول:</h3>
+
+    <form>
+        <label>الاسم الأول:</label>
+        <input type="text" name="first_name"><br>
+
+        <label>اللقب:</label>
+        <input type="text" name="last_name"><br>
+
+        <label>العنوان:</label>
+        <input type="text" name="address"><br>
+
+        <label>اكتب الرمز:</label>
+        <input type="password" name="code"><br>
+
+        <label>اعد كتابة الرمز:</label>
+        <input type="password" name="confirm_code"><br>
+
+        <label>الجنس:</label>
+        <input type="radio" name="gender" value="ذكر" checked> ذكر
+        <input type="radio" name="gender" value="أنثى"> أنثى<br>
+
+        <label>تاريخ الميلاد:</label>
+        <select name="year">
+            <option>2004</option>
+            <option>2005</option>
+            <option>2006</option>
+            <!-- أضف المزيد حسب الحاجة -->
+        </select>
+
+        <select name="month">
+            <option>يناير</option>
+            <option>فبراير</option>
+            <option>مارس</option>
+            <!-- أضف المزيد حسب الحاجة -->
+        </select>
+
+        <select name="day">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <!-- أضف المزيد حسب الحاجة -->
+        </select><br>
+
+        <label>هل أنت مسلم:</label>
+        <input type="checkbox" name="muslim"><br>
+
+        <label>هل تجيد اللغة العربية:</label>
+        <input type="checkbox" name="arabic"><br>
+
+        <label>هل تجيد اللغة الإنجليزية:</label>
+        <input type="checkbox" name="english"><br>
+
+        <label>لونك المفضل:</label>
+        <input type="color" name="color"><br>
+
+        <label>تحميل صورة شخصية:</label>
+        <input type="file" name="profile_pic"><br><br>
+
+        <input type="submit" value="إرسال">
+        <input type="reset" value="مسح">
+    </form>
+
+</body>
+</html>
